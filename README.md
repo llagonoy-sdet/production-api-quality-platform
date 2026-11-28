@@ -1,4 +1,4 @@
-# Production API Quality Platform
+# Python API Testing Framework
 
 An evolving software test automation platform built with Python.
 
